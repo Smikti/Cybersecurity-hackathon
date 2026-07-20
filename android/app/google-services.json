@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1030076556987",
+    "project_id": "cyberhack-ad0f8",
+    "storage_bucket": "cyberhack-ad0f8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030076556987:android:d9e73fcd4b7c8f55bbab9e",
+        "android_client_info": {
+          "package_name": "com.example.flutter_cyber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChd1ixegx91xSYi4GmMWlxGN-y71kW_34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
